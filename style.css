@@ -1,0 +1,94 @@
+/* Основні стилі сторінки */
+body {
+    font-family: 'Arial', sans-serif;
+    background: linear-gradient(140deg, #eea 0%, #ba2 100%);
+    color: gray;
+    margin: 0;
+    padding: 20px;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.container {
+    background: rgba(255,248,190,2);
+    padding: 40px;
+    border-radius: 15px;
+    backdrop-filter: blur(50px);
+    max-width: 700px;
+    width: 100%;
+    text-align: center;
+}
+
+h1 {
+    margin-bottom: 25px;
+    cursor: pointer;
+    transition: color 0.3s ease;
+}
+
+.highlight {
+    background: linear-gradient(10deg, #99edea 0%, #fff39d 100%);
+    padding: 12px;
+    border-radius: 10px;
+    color: #7a7a8a;
+    margin-bottom: 20px;
+    display: inline-block;
+}
+
+.special-text {
+    font-size: 1.2em;
+    font-weight: bold;
+}
+
+button {
+    background: #b9f1ff;
+    color: #6e6eb7;
+    border: none;
+    padding: 20px 24px;
+    margin: 10px;
+    border-radius: 20px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: all 0.3s ease;
+}
+
+button:hover {
+    transform: translateY(-3px) scale(1.05);
+    box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+}
+
+.image-preview {
+    margin-top: 25px;
+}
+
+.uploaded-image {
+    border: 3px solid #fff;
+    border-radius: 12px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.4);
+    transition: transform 0.3s ease;
+}
+
+.uploaded-image:hover {
+    transform: scale(1.05);
+}
+
+#message div {
+    background: rgba(255,255,255,0.2);
+    padding: 15px;
+    border-radius: 8px;
+    margin-top: 15px;
+    font-weight: bold;
+}
+
+@media (max-width: 600px) {
+    body {
+        padding: 10px;
+    }
+    .container {
+        padding: 20px;
+    }
+    h1 {
+        font-size: 1.5em;
+    }
+}
